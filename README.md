@@ -53,4 +53,4 @@
 
 ## Tech Stack
 
-<img src="./tech-stack.gif" width="100%" alt="C++, Go, HTML, CSS, JavaScript and Python. Next to learn: TypeScript, React, Node.js, Tailwind CSS, Docker and FastAPI.">
+<img src="./tech-stack-walk.gif" width="100%" alt="Tech Stack">
